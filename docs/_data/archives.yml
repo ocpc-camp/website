@@ -65,6 +65,10 @@
   - day: Day 4
     name: Kyoto Contest
     links:
+      atcoder:
+        url: https://atcoder.jp/contests/kupc2024/tasks
+        label: Japanese originals
+        note: The camp used 12 of the 16 problems.
       standings: https://acmallukrainian.ho.ua/camps/osijek/2026/winter/4/standings.html
       eolymp: https://ocpc2026w.eolymp.space/contests/rofq4l68mt2dp1esn9ncjjllcg
   - day: Day 5

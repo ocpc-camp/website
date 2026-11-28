@@ -14,6 +14,7 @@ title: Archive
     <li><img class="platform-icon" src="/images/platforms/eolymp.png" alt=""> <strong>eolymp</strong> — the contest's login / entry page</li>
     <li><img class="platform-icon" src="/images/platforms/codeforces.png" alt=""> <strong>Codeforces gym</strong></li>
     <li><img class="platform-icon" src="/images/platforms/ucup.png" alt=""> <strong>Universal Cup</strong></li>
+    <li><img class="platform-icon" src="/images/platforms/atcoder.png" alt=""> <strong>AtCoder</strong></li>
   </ul>
   <p class="mb-0">Each icon appears only where that link exists.</p>
 </div>
@@ -72,11 +73,16 @@ title: Archive
                   {% else %}
                     {% if namelink %}<a href="{{ namelink }}" target="_blank" rel="noopener" class="text-decoration-none">{{ contest.day }}</a>{% else %}{{ contest.day }}{% endif %}
                   {% endif %}
+                  {% if contest.links.atcoder %}
+                    <small class="d-block text-muted"><a href="{{ contest.links.atcoder.url }}" target="_blank" rel="noopener">{{ contest.links.atcoder.label }}</a>. {{ contest.links.atcoder.note }}</small>
+                  {% endif %}
                 </span>
                 <span class="d-flex align-items-center gap-2 flex-shrink-0">
                   {% if contest.links.eolymp %}<a href="{{ contest.links.eolymp }}" target="_blank" rel="noopener" title="eolymp — contest login"><img class="platform-icon" src="/images/platforms/eolymp.png" alt="eolymp"></a>{% else %}<span class="platform-icon"></span>{% endif %}
                   {% if contest.links.gym %}<a href="{{ contest.links.gym }}" target="_blank" rel="noopener" title="Codeforces gym"><img class="platform-icon" src="/images/platforms/codeforces.png" alt="Codeforces gym"></a>{% else %}<span class="platform-icon"></span>{% endif %}
-                  {% if contest.links.ucup %}<a href="{{ contest.links.ucup }}" target="_blank" rel="noopener" title="Universal Cup"><img class="platform-icon" src="/images/platforms/ucup.png" alt="Universal Cup"></a>{% else %}<span class="platform-icon"></span>{% endif %}
+                  {% if contest.links.ucup %}<a href="{{ contest.links.ucup }}" target="_blank" rel="noopener" title="Universal Cup"><img class="platform-icon" src="/images/platforms/ucup.png" alt="Universal Cup"></a>{% endif %}
+                  {% if contest.links.atcoder %}<a href="{{ contest.links.atcoder.url }}" target="_blank" rel="noopener" title="AtCoder — {{ contest.links.atcoder.label }}"><img class="platform-icon" src="/images/platforms/atcoder.png" alt="AtCoder — {{ contest.links.atcoder.label }}"></a>{% endif %}
+                  {% unless contest.links.ucup or contest.links.atcoder %}<span class="platform-icon"></span>{% endunless %}
                 </span>
               </li>
             {% endfor %}
