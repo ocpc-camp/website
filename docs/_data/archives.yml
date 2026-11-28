@@ -56,6 +56,7 @@
     links:
       standings: https://acmallukrainian.ho.ua/camps/osijek/2026/winter/1/standings.html
       eolymp: https://ocpc2026w.eolymp.space/contests/mi9vnankul3g72sfvkn0heloj8
+      gym: https://codeforces.com/gym/106862
   - day: Day 2
     name: FFT Contest
     links:
@@ -162,6 +163,7 @@
     links:
       standings: https://acmallukrainian.ho.ua/camps/osijek/2025/winter/2/standings.html
       eolymp: https://osijek2025w.eolymp.space/contests/3cahde1ap13adf677iff6bdqio
+      gym: https://codeforces.com/gym/106860
   - day: Day 4
     name: Lviv University Contest
     links:
@@ -280,6 +282,7 @@
     links:
       standings: https://acmallukrainian.ho.ua/camps/osijek/2024/winter/5/standings.html
       eolymp: https://osijek2024w.eolymp.space/contests/f71cbkpdp94vl09m8o8ao3aa28
+      gym: https://codeforces.com/gym/106863
   - day: Day 6
     name: Potyczki Algorytmiczne Contest
     title: 'Osijek Competitive Programming Camp, Winter 2024, Day 6: Potyczki Algorytmiczne Contest (The 3rd Universal Cup. Stage 2: Zielona Góra)'
