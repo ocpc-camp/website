@@ -55,16 +55,9 @@
       url: "https://www.hudsonrivertrading.com/careers/"
   
 - id: "silares"
-  name: "Silares (SLRS)"
   tier: "gold"
-  logo_src: "/images/silares-red.svg"
-  logo_alt: "Silares Logo"
-  logo_style: "max-height:60px;"
-  buttons:
-    - text: "Website"
-      url: "https://www.silares.com/"
-    - text: "Email"
-      url: "mailto:info@silares.com"
+  footer_logo_src: "/images/silares-red.svg"
+  footer_logo_alt: "Silares Logo"
 
 - id: "pinely"
   name: "Pinely"

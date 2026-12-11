@@ -9,17 +9,14 @@
        | where_exp: "item", "item.tier != 'partner'" %}
     {% for sponsor in sponsor_list %}
       <div class="col text-center">
-        <a 
-          href="{% if sponsor.buttons and sponsor.buttons.size > 0 %}{{ sponsor.buttons[0].url }}{% else %}#{% endif %}"
-          target="_blank"
-          rel="noopener"
-        >
-          <img
-            src="{{ sponsor.footer_logo_src | default: sponsor.logo_src }}"
-            alt="{{ sponsor.footer_logo_alt | default: sponsor.logo_alt }}"
-            class="img-fluid osi-partner-logo"
-          />
-        </a>
+        {% assign sponsor_url = sponsor.buttons[0].url %}
+        {% if sponsor_url %}<a href="{{ sponsor_url }}" target="_blank" rel="noopener">{% endif %}
+        <img
+          src="{{ sponsor.footer_logo_src | default: sponsor.logo_src }}"
+          alt="{{ sponsor.footer_logo_alt | default: sponsor.logo_alt }}"
+          class="img-fluid osi-partner-logo"
+        />
+        {% if sponsor_url %}</a>{% endif %}
       </div>
     {% endfor %}
   </div>
