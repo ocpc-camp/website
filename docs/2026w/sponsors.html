@@ -36,14 +36,16 @@ title: Sponsors
 
             <!-- "Read More" + Buttons -->
             <div class="mt-auto">
-              <button
-                class="btn btn-outline-primary btn-sm w-100"
-                type="button"
-                data-bs-toggle="modal"
-                data-bs-target="#{{ sponsor.id }}Modal"
-              >
-                Read More
-              </button>
+              {% if sponsor.modal_paragraphs %}
+                <button
+                  class="btn btn-outline-primary btn-sm w-100"
+                  type="button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#{{ sponsor.id }}Modal"
+                >
+                  Read More
+                </button>
+              {% endif %}
               <div class="d-grid gap-2 mt-2">
                 {% for button in sponsor.buttons %}
                   <a
@@ -85,14 +87,16 @@ title: Sponsors
             
             <!-- "Read More" + Buttons -->
             <div class="mt-auto">
-              <button
-                class="btn btn-outline-primary btn-sm w-100"
-                type="button"
-                data-bs-toggle="modal"
-                data-bs-target="#{{ sponsor.id }}Modal"
-              >
-                Read More
-              </button>
+              {% if sponsor.modal_paragraphs %}
+                <button
+                  class="btn btn-outline-primary btn-sm w-100"
+                  type="button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#{{ sponsor.id }}Modal"
+                >
+                  Read More
+                </button>
+              {% endif %}
               <div class="d-grid gap-2 mt-2">
                 {% for button in sponsor.buttons %}
                   <a
@@ -114,7 +118,7 @@ title: Sponsors
 
 <!-- ========================= MODALS SECTION ========================= -->
 
-{% assign displayed_sponsors = non_partner_sponsors %}
+{% assign displayed_sponsors = non_partner_sponsors | where_exp: 'item', 'item.modal_paragraphs' %}
 {% for sponsor in displayed_sponsors %}
 <div
   class="modal fade"

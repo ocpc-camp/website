@@ -60,18 +60,6 @@
   logo_src: "/images/silares-red.svg"
   logo_alt: "Silares Logo"
   logo_style: "max-height:60px;"
-  short_paragraphs:
-    - >
-      Silares (SLRS) is a quantitative trading and research firm in SoHo, specializing in ultra-low-latency systems for global markets and AI, built by a collaborative, meritocratic team focused on innovation.
-  modal_paragraphs:
-    - >
-      Silares (SLRS) is a quantitative trading and research firm based in SoHo.
-    - >
-      We build ultra-low-latency systems for global markets and artificial intelligence. Our highly technical team believes in treating complex systems as intellectual disciplines, something that can be studied, refined, and innovated upon.
-    - >
-      We're a small team built on collaboration and meritocracy. We avoid the bureaucracy inherent in larger firms and labs, executing ideas directly into production where the best ideas win and the people who build them share in the returns.
-    - >
-      Company website: <a href="https://www.silares.com/" target="_blank">www.silares.com</a>
   buttons:
     - text: "Website"
       url: "https://www.silares.com/"
