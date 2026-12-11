@@ -7,8 +7,8 @@
 # Migration snapshot of the existing Winter 2026 archive, taken November 2026.
 # This is not asserted to be the original end-of-camp revision.
 2026w:
-  tag: archive/2026w-4
-  commit: 495b8f86c17599d8d1b813b9cbab10b1e7f0d5a0
+  tag: archive/2026w-5
+  commit: ee43883c97e3b7db6af83aa139a16d7e55bdf232
 # Migration snapshots of the six older archives as preserved on 5 November 2026.
 # Each tag includes the edition's original paths, data and shared assets.
 2025s:
