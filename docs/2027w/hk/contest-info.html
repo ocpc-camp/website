@@ -4,11 +4,12 @@ title: Contest information
 {% include_relative before.html %}
 <h1>Contests and standings</h1>
 <p>Both winter editions use the same seven contests. Choose one edition and keep the problems private until their release is authorized.</p>
-<p>Sign in with your team account and try the <a href="https://ocpc.eolymp.space/en/contests/test">practice contest</a> before Day 1. All start times are in Hong Kong time (UTC+8). See the <a href="schedule.html">full schedule</a> for solution discussions.</p>
+<p>Sign in with your team account and try the <a href="https://ocpc.eolymp.space/en/contests/test">practice contest</a> before Day 1. The <a href="https://ocpc.eolymp.space/scoreboards/test">practice scoreboard</a> includes teams from earlier camps.</p>
+<p>All start times are in Hong Kong time (UTC+8). See the <a href="schedule.html">full schedule</a> for solution discussions.</p>
 {% assign setters = "Colin and friends|Kinon and Pyqe|University of Latvia|KIT|Pizza|Trademark|Ballmer Peak" | split: "|" %}
 <div class="table-responsive">
-  <table class="table align-middle">
-    <thead><tr><th scope="col">Contest</th><th scope="col">Date</th><th scope="col">Start</th><th scope="col">Authors</th></tr></thead>
+  <table class="table table-sm align-middle">
+    <thead><tr><th scope="col">Contest</th><th scope="col">Start</th><th scope="col">Authors</th><th scope="col">Scoreboard</th></tr></thead>
     <tbody>
     {% for day in site.data['2027w'].hk.schedule.days %}
       {% if day.contest %}
@@ -16,16 +17,20 @@ title: Contest information
         {% assign round = day.blocks | where: "text", "Contest" | first %}
         <tr>
           <th scope="row"><a href="https://ocpc.eolymp.space/en/contests/hk2027w-d{{ day.contest }}">Day {{ day.contest }}</a></th>
-          <td>{{ day.short_date }}</td>
-          <td>{{ round.time | split: "–" | first }}</td>
+          <td>{{ day.short_date | replace: "January", "Jan" }}<br class="d-sm-none"> {{ round.time | split: "–" | first }}</td>
           <td>{{ setters[index] }}</td>
+          <td><a href="https://ocpc.eolymp.space/scoreboards/hk2027w-d{{ day.contest }}">Day {{ day.contest }} standings</a></td>
         </tr>
       {% endif %}
     {% endfor %}
+      <tr>
+        <th scope="row" colspan="3">Overall</th>
+        <td><a href="https://ocpc.eolymp.space/scoreboards/hk2027w-total">Combined standings</a></td>
+      </tr>
     </tbody>
   </table>
 </div>
-<p>Scoreboard and rating links will appear here when available.</p>
+<p>Rating links will appear here when available.</p>
 <h2>Taking part online</h2>
 <p>You may start within 24 hours of the onsite start and receive the full five-hour run. Solution discussions follow the onsite schedule, with recordings available afterwards.</p>
 <h2>Contest environment</h2>
